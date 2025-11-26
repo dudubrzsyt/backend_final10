@@ -1,0 +1,3 @@
+INSERT INTO CONTA(numero, saldo) VALUES ('1234-5', 1500);
+INSERT INTO CONTA(numero, saldo) VALUES ('9876-0', 800);
+INSERT INTO CONTA(numero, saldo) VALUES ('1234-5', 1500);

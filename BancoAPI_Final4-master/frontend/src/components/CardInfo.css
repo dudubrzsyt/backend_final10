@@ -1,0 +1,85 @@
+/* ============================
+   TEMA GLOBAL NUBANK + PORSCHE
+   ============================ */
+:root {
+  --preto-premium: #050506;
+  --roxo-neon: #7a00ff;
+  --roxo-fosco: #4b0082;
+  --azul-neon: #004eff;
+  --dourado: #d4af37;
+
+  --texto-claro: #f5f5f5;
+  --glass: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.12);
+
+  --radius: 18px;
+  --transicao: 0.4s ease;
+}
+
+/* Fundo geral */
+body {
+  background: radial-gradient(circle at top left, #0a0014, #040008, #000000);
+  color: var(--texto-claro);
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Cards com efeito Porsche / Nubank */
+.card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  padding: 25px;
+  border-radius: var(--radius);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 0 20px rgba(122, 0, 255, 0.2);
+  transition: var(--transicao);
+}
+
+.card:hover {
+  box-shadow: 0 0 30px rgba(122, 0, 255, 0.5), 0 0 40px rgba(0, 78, 255, 0.4);
+  transform: translateY(-6px);
+}
+
+/* Botões estilo Porsche */
+.btn {
+  background: linear-gradient(45deg, var(--roxo-neon), var(--azul-neon));
+  border: none;
+  padding: 14px 30px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  font-size: 1rem;
+  transition: var(--transicao);
+  box-shadow: 0 0 12px rgba(122, 0, 255, 0.4);
+}
+
+.btn:hover {
+  box-shadow: 0 0 25px rgba(122, 0, 255, 1);
+  transform: scale(1.05);
+}
+
+/* Texto dourado premium */
+.luxo {
+  color: var(--dourado);
+  font-weight: 600;
+}
+
+/* ANIMAÇÃO GRADIENTE LUXUOSA */
+.gradient-animado {
+  background: linear-gradient(120deg, #12001a, #200040, #00001f);
+  background-size: 300%;
+  animation: animarGradiente 12s infinite alternate;
+}
+
+@keyframes animarGradiente {
+  0% { background-position: 0%; }
+  100% { background-position: 100%; }
+}
